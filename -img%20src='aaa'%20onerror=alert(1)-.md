@@ -1,0 +1,1 @@
+[<img%20src='aaa'%20onerror=alert(1)>](http://.../)
